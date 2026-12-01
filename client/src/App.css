@@ -1,0 +1,202 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: "Inter", Arial, sans-serif;
+  color: #1f1b2e;
+  background: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.app-title {
+  color: #6d28d9;
+  font-size: 32px;
+  margin: 0 0 32px;
+}
+
+.task-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.task-input,
+.task-select,
+.task-date {
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  color: #1f1b2e;
+  background: #ffffff;
+}
+
+.task-input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #6d28d9;
+  outline-offset: 2px;
+}
+
+.btn-purple {
+  background: #6d28d9;
+  color: #ffffff;
+}
+
+.btn-gold {
+  background: #f5b301;
+  color: #1f1b2e;
+}
+
+.btn-red {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.btn-neutral {
+  background: #e5e7eb;
+  color: #1f1b2e;
+}
+
+.btn.is-selected {
+  outline: 2px solid #1f1b2e;
+  outline-offset: 2px;
+}
+
+.filter-section {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.remaining-count {
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.task-table th {
+  background: #f3eeff;
+  color: #1f1b2e;
+  padding: 16px;
+  font-weight: 600;
+}
+
+.task-table td {
+  padding: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.task-table tr:hover {
+  background: #faf9ff;
+}
+
+.task-completed {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.priority-low {
+  color: green;
+}
+
+.priority-medium {
+  color: #d97706;
+}
+
+.priority-high {
+  color: red;
+}
+
+.action-buttons,
+.edit-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.edit-controls input {
+  min-width: 120px;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.task-checkbox {
+  accent-color: #6d28d9;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .app-container {
+    padding: 16px;
+  }
+
+  .app-title {
+    font-size: 26px;
+  }
+
+  .task-form {
+    align-items: stretch;
+  }
+
+  .task-input {
+    flex-basis: 100%;
+  }
+
+  .task-table {
+    min-width: 680px;
+  }
+}
